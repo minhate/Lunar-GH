@@ -1500,8 +1500,8 @@ impl LuaRuntime {
             let mut all_cmds: Vec<GsUiCmd> = st.draws.iter().take(58).cloned().collect();
             let mut stack_y = 24.0f32;
             for t in st.toasts.iter().take(6) {
-                let chars = t.msg.chars().count().min(30) as f32;
-                let w = t.w.unwrap_or_else(|| (chars * 27.0 * t.sx + t.pad_x * 2.0).clamp(90.0, 592.0));
+                let chars = t.msg.chars().count().min(26) as f32;
+                let w = t.w.unwrap_or_else(|| (chars * 22.0 * t.sx + t.pad_x * 2.0).clamp(80.0, 592.0));
                 let h = t.h.unwrap_or_else(|| (34.0 * t.sy + t.pad_y * 2.0).max(16.0));
                 let y = t.y.unwrap_or(stack_y);
                 let tx = t.x.unwrap_or(320.0);
@@ -1525,11 +1525,12 @@ impl LuaRuntime {
                     });
                     if t.y.is_none() { stack_y += (30.0 * t.sy).max(14.0); }
                 } else {
-                    let rx = if t.align == 1 { tx - w * 0.5 } else { tx - t.pad_x };
-                    let text_y = y + t.text_dy.unwrap_or_else(|| (h - 32.0 * t.sy) * 0.5 - 2.0);
+                    let rx = if (t.align & 1) != 0 { tx - w * 0.5 } else { tx - t.pad_x };
+                    // cMessDrawFont_setDrawPos align bitmask: bit 0 = H-center, bit 1 = V-center (0x002AF774/0x002AF7D0)
+                    let text_y = y + h * 0.5 + t.text_dy.unwrap_or(0.0);
                     all_cmds.push(GsUiCmd {
                         kind: 1,
-                        align: t.align,
+                        align: t.align | 2,
                         x: rx,
                         y,
                         w,
@@ -2294,7 +2295,7 @@ impl LuaRuntime {
                 let mut w = (tag.chars().count().min(26) as f32 * 6.5 + 14.0).max(36.0);
                 let mut h = 18.0f32;
                 let mut text_dx = 0.0f32;
-                let mut text_dy = -10.5f32;
+                let mut text_dy = 0.0f32;
                 let mut sc = 0.45f32;
                 let mut border_rgba = 0xFFFFFF44u32;
                 if let Some(o) = opts {
@@ -2308,7 +2309,7 @@ impl LuaRuntime {
                     }
                 }
                 s.lock().unwrap().draws.push(GsUiCmd {
-                    kind: 1, align: 1, x: x - w * 0.5, y: y - h * 0.5, w, h,
+                    kind: 1, align: 3, x: x - w * 0.5, y: y - h * 0.5, w, h,
                     fg_abgr: rgba_to_gs_abgr(bg.map(parse_color_arg).unwrap_or(0xB82038DD)),
                     bg_abgr: rgba_to_gs_abgr(border_rgba), ratio: 0.0,
                     text: tag, text_x: x + text_dx, text_y: y + text_dy,
@@ -2361,7 +2362,7 @@ impl LuaRuntime {
                         let mut w = (tag.chars().count().min(26) as f32 * 6.5 + 12.0).max(32.0);
                         let mut h = 18.0f32;
                         let mut text_dx = 0.0f32;
-                        let mut text_dy = -10.5f32;
+                        let mut text_dy = 0.0f32;
                         let mut sc = 0.42f32;
                         let mut border_rgba = 0xFFFFFF44u32;
                         if let Some(o) = opts {
@@ -2375,7 +2376,7 @@ impl LuaRuntime {
                             }
                         }
                         st.draws.push(GsUiCmd {
-                            kind: 1, align: 1, x: sx - w * 0.5, y: sy - h * 0.5, w, h,
+                            kind: 1, align: 3, x: sx - w * 0.5, y: sy - h * 0.5, w, h,
                             fg_abgr: rgba_to_gs_abgr(bg.map(parse_color_arg).unwrap_or(0xB82038E0)),
                             bg_abgr: rgba_to_gs_abgr(border_rgba), ratio: 0.0,
                             text: tag, text_x: sx + text_dx, text_y: sy + text_dy,
