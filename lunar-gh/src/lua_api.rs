@@ -402,6 +402,7 @@ pub struct LuaRuntime {
     mods_last_sig: u64,
     watch_tick: u32,
     last_tick: Instant,
+    last_game_tick: Instant,
     err_cooldown: HashMap<String, u32>,
 }
 
@@ -580,6 +581,7 @@ impl LuaRuntime {
             mods_last_sig: scan_mods_sig(mods_dir),
             watch_tick: 0,
             last_tick: Instant::now(),
+            last_game_tick: Instant::now(),
             err_cooldown: HashMap::new(),
         };
         rt.install_api()?;
@@ -875,7 +877,7 @@ impl LuaRuntime {
 
     /// Runs one tick against PCSX2 via batched PINE IPC, executes Lua hooks & declarative perks, flushes writes.
     pub fn step_frame(&mut self) -> TelemetrySnapshot {
-        let dt = self.last_tick.elapsed().as_secs_f64().clamp(0.0, 0.25);
+        let wall_dt = self.last_tick.elapsed().as_secs_f64().clamp(0.0, 0.25);
         self.last_tick = Instant::now();
         self.watch_tick = self.watch_tick.wrapping_add(1);
         if self.watch_tick % 30 == 0 {
@@ -899,6 +901,7 @@ impl LuaRuntime {
         }
         let connected = self.sync_from_pcsx2();
         if !connected {
+            self.last_game_tick = Instant::now();
             return self.telemetry();
         }
 
@@ -906,7 +909,7 @@ impl LuaRuntime {
         {
             let mut st = self.shared.lock().unwrap();
             for t in &mut st.toasts {
-                t.rem -= dt;
+                t.rem -= wall_dt;
             }
             st.toasts.retain(|t| t.rem > 0.0);
         }
@@ -922,6 +925,11 @@ impl LuaRuntime {
             self.flush_writes();
             return self.telemetry();
         }
+
+        // Measure full elapsed wall-clock time since the previous PS2 gameplay frame so
+        // Rule cooldowns, Timers, Statuses, and regen tick in real seconds (not 8 ms poll slices).
+        let dt = self.last_game_tick.elapsed().as_secs_f64().clamp(0.0, 0.25);
+        self.last_game_tick = Instant::now();
 
         // Apply passive TOML/Lua powerup modifiers with clean teardown when toggled off
         let active_powerups: Vec<PowerupDef> = {
