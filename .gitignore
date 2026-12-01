@@ -1,0 +1,31 @@
+# Secrets & local machine config (keep personal tokens & paths private)
+.env
+.env.*
+!.env.example
+lunar-gh.json
+*.kv
+
+# Internal agent notes & local dev scripts
+AGENTS.md
+PROJECT_STATE.md
+tools/
+ghmods-core/
+
+# Game dumps & extracted ISO assets (never commit copyrighted data)
+iso_work/
+*.iso
+*.chd
+*.bin
+*.afs
+*.sfd
+*.rel
+
+# Build & local caches
+target/
+__pycache__/
+*.pyc
+.venv/
+*.log
+*.exe
+*.pdb
+*.zip

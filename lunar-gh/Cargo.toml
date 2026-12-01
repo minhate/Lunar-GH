@@ -1,0 +1,12 @@
+[package]
+name = "lunar-gh"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Lunar-GH: Non-destructive mod orchestrator and Clover .DAT codec for God Hand (SLUS-21503)"
+
+[dependencies]
+eframe = "0.31"
+image = { version = "0.25", default-features = false, features = ["png"] }
+mlua = { version = "0.10", features = ["lua54", "vendored"] }
+rfd = "0.15"

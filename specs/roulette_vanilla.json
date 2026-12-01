@@ -1,0 +1,285 @@
+{
+  "source": "SLUS_215.03 @ 0x0042AD58",
+  "count": 31,
+  "entries": [
+    {
+      "id": 0,
+      "name_msg_id": "0x30D1",
+      "desc_msg_id": "0x2085",
+      "price": 30000,
+      "orb_cost": 1,
+      "shop_flag": "0x09",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 1,
+      "name_msg_id": "0x30D2",
+      "desc_msg_id": "0x2086",
+      "price": 4000,
+      "orb_cost": 1,
+      "shop_flag": "0xFF",
+      "sold_in_us_shop": false
+    },
+    {
+      "id": 2,
+      "name_msg_id": "0x30D3",
+      "desc_msg_id": "0x2087",
+      "price": 4000,
+      "orb_cost": 1,
+      "shop_flag": "0xFF",
+      "sold_in_us_shop": false
+    },
+    {
+      "id": 3,
+      "name_msg_id": "0x30D4",
+      "desc_msg_id": "0x2088",
+      "price": 6000,
+      "orb_cost": 1,
+      "shop_flag": "0xFF",
+      "sold_in_us_shop": false
+    },
+    {
+      "id": 4,
+      "name_msg_id": "0x30D5",
+      "desc_msg_id": "0x2089",
+      "price": 6000,
+      "orb_cost": 1,
+      "shop_flag": "0x02",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 5,
+      "name_msg_id": "0x30D6",
+      "desc_msg_id": "0x208A",
+      "price": 5000,
+      "orb_cost": 2,
+      "shop_flag": "0x01",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 6,
+      "name_msg_id": "0x30D7",
+      "desc_msg_id": "0x208B",
+      "price": 30000,
+      "orb_cost": 3,
+      "shop_flag": "0x06",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 7,
+      "name_msg_id": "0x30D8",
+      "desc_msg_id": "0x208C",
+      "price": 5000,
+      "orb_cost": 1,
+      "shop_flag": "0xFF",
+      "sold_in_us_shop": false
+    },
+    {
+      "id": 8,
+      "name_msg_id": "0x30D9",
+      "desc_msg_id": "0x208D",
+      "price": 15000,
+      "orb_cost": 2,
+      "shop_flag": "0x02",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 9,
+      "name_msg_id": "0x30DA",
+      "desc_msg_id": "0x208E",
+      "price": 100000,
+      "orb_cost": 3,
+      "shop_flag": "0x09",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 10,
+      "name_msg_id": "0x30DB",
+      "desc_msg_id": "0x208F",
+      "price": 7000,
+      "orb_cost": 2,
+      "shop_flag": "0x03",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 11,
+      "name_msg_id": "0x30DC",
+      "desc_msg_id": "0x2090",
+      "price": 10000,
+      "orb_cost": 0,
+      "shop_flag": "0xFF",
+      "sold_in_us_shop": false
+    },
+    {
+      "id": 12,
+      "name_msg_id": "0x30DD",
+      "desc_msg_id": "0x2091",
+      "price": 10000,
+      "orb_cost": 2,
+      "shop_flag": "0x06",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 13,
+      "name_msg_id": "0x30DE",
+      "desc_msg_id": "0x2092",
+      "price": 8000,
+      "orb_cost": 1,
+      "shop_flag": "0x02",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 14,
+      "name_msg_id": "0x30DF",
+      "desc_msg_id": "0x2093",
+      "price": 6000,
+      "orb_cost": 1,
+      "shop_flag": "0xFF",
+      "sold_in_us_shop": false
+    },
+    {
+      "id": 15,
+      "name_msg_id": "0x30E0",
+      "desc_msg_id": "0x2094",
+      "price": 10000,
+      "orb_cost": 1,
+      "shop_flag": "0xFF",
+      "sold_in_us_shop": false
+    },
+    {
+      "id": 16,
+      "name_msg_id": "0x30E1",
+      "desc_msg_id": "0x2095",
+      "price": 7000,
+      "orb_cost": 1,
+      "shop_flag": "0x02",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 17,
+      "name_msg_id": "0x30E2",
+      "desc_msg_id": "0x2096",
+      "price": 13000,
+      "orb_cost": 2,
+      "shop_flag": "0x05",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 18,
+      "name_msg_id": "0x30E3",
+      "desc_msg_id": "0x2097",
+      "price": 6000,
+      "orb_cost": 1,
+      "shop_flag": "0x01",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 19,
+      "name_msg_id": "0x30E4",
+      "desc_msg_id": "0x2098",
+      "price": 15000,
+      "orb_cost": 1,
+      "shop_flag": "0x07",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 20,
+      "name_msg_id": "0x30E5",
+      "desc_msg_id": "0x2099",
+      "price": 10000,
+      "orb_cost": 1,
+      "shop_flag": "0x05",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 21,
+      "name_msg_id": "0x30E6",
+      "desc_msg_id": "0x209A",
+      "price": 8000,
+      "orb_cost": 1,
+      "shop_flag": "0x04",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 22,
+      "name_msg_id": "0x30E7",
+      "desc_msg_id": "0x209B",
+      "price": 9000,
+      "orb_cost": 1,
+      "shop_flag": "0x02",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 23,
+      "name_msg_id": "0x30E8",
+      "desc_msg_id": "0x209C",
+      "price": 5000,
+      "orb_cost": 2,
+      "shop_flag": "0xFF",
+      "sold_in_us_shop": false
+    },
+    {
+      "id": 24,
+      "name_msg_id": "0x30E9",
+      "desc_msg_id": "0x209D",
+      "price": 10000,
+      "orb_cost": 3,
+      "shop_flag": "0xFF",
+      "sold_in_us_shop": false
+    },
+    {
+      "id": 25,
+      "name_msg_id": "0x30EA",
+      "desc_msg_id": "0x209E",
+      "price": 6000,
+      "orb_cost": 1,
+      "shop_flag": "0x02",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 26,
+      "name_msg_id": "0x30EB",
+      "desc_msg_id": "0x209F",
+      "price": 10000,
+      "orb_cost": 1,
+      "shop_flag": "0x03",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 27,
+      "name_msg_id": "0x30EC",
+      "desc_msg_id": "0x20A0",
+      "price": 8000,
+      "orb_cost": 1,
+      "shop_flag": "0x03",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 28,
+      "name_msg_id": "0x30ED",
+      "desc_msg_id": "0x20A1",
+      "price": 15000,
+      "orb_cost": 2,
+      "shop_flag": "0xFF",
+      "sold_in_us_shop": false
+    },
+    {
+      "id": 29,
+      "name_msg_id": "0x30EE",
+      "desc_msg_id": "0x20A2",
+      "price": 12000,
+      "orb_cost": 1,
+      "shop_flag": "0x04",
+      "sold_in_us_shop": true
+    },
+    {
+      "id": 30,
+      "name_msg_id": "0x30EF",
+      "desc_msg_id": "0x20A3",
+      "price": 50000,
+      "orb_cost": 2,
+      "shop_flag": "0x09",
+      "sold_in_us_shop": true
+    }
+  ]
+}

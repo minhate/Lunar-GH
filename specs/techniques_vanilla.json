@@ -1,0 +1,1642 @@
+{
+  "source": "etc/core.bin[4] (SLD) + style_presets.cpp kMoveNames",
+  "total_techniques": 120,
+  "obtainable_count": 114,
+  "fixed_count": 6,
+  "obtainable": [
+    {
+      "index": 0,
+      "skill_id": 0,
+      "name": "Left Jab 1",
+      "prereq_id": -1,
+      "flags_hex": "0x7",
+      "slot_group": 0,
+      "sort_key_hex": "0x1E0000",
+      "prices": [
+        6000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "skill_id": 1,
+      "name": "Left Jab 2",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 1,
+      "sort_key_hex": "0x1",
+      "prices": [
+        10000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 2,
+      "skill_id": 2,
+      "name": "Left Jab 3",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 4,
+      "sort_key_hex": "0x2",
+      "prices": [
+        15000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 3,
+      "skill_id": 3,
+      "name": "Mach Speed Jab 1",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 2,
+      "sort_key_hex": "0x26",
+      "prices": [
+        2000,
+        3000,
+        5000
+      ]
+    },
+    {
+      "index": 4,
+      "skill_id": 4,
+      "name": "Straight 1",
+      "prereq_id": -1,
+      "flags_hex": "0x7",
+      "slot_group": 0,
+      "sort_key_hex": "0x14000B",
+      "prices": [
+        6000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 5,
+      "skill_id": 5,
+      "name": "Straight 2",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 1,
+      "sort_key_hex": "0xC",
+      "prices": [
+        10000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 6,
+      "skill_id": 6,
+      "name": "Straight 3",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 5,
+      "sort_key_hex": "0xD",
+      "prices": [
+        2000,
+        7500,
+        12500
+      ]
+    },
+    {
+      "index": 7,
+      "skill_id": 7,
+      "name": "Long Straight 1",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 0,
+      "sort_key_hex": "0xE",
+      "prices": [
+        8000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 8,
+      "skill_id": 8,
+      "name": "Long Straight 2",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 2,
+      "sort_key_hex": "0xF",
+      "prices": [
+        12000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 9,
+      "skill_id": 9,
+      "name": "Long Straight 3",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 4,
+      "sort_key_hex": "0x10",
+      "prices": [
+        3000,
+        1500,
+        5000
+      ]
+    },
+    {
+      "index": 10,
+      "skill_id": 10,
+      "name": "Left Hook 1",
+      "prereq_id": -1,
+      "flags_hex": "0x7",
+      "slot_group": 0,
+      "sort_key_hex": "0x3",
+      "prices": [
+        6000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 11,
+      "skill_id": 11,
+      "name": "Left Hook 2",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 2,
+      "sort_key_hex": "0x4",
+      "prices": [
+        10000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 12,
+      "skill_id": 12,
+      "name": "Left Hook 3",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 6,
+      "sort_key_hex": "0x5",
+      "prices": [
+        3000,
+        7500,
+        12500
+      ]
+    },
+    {
+      "index": 13,
+      "skill_id": 13,
+      "name": "Uppercut 1",
+      "prereq_id": -1,
+      "flags_hex": "0x7",
+      "slot_group": 0,
+      "sort_key_hex": "0x6",
+      "prices": [
+        8000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 14,
+      "skill_id": 14,
+      "name": "Uppercut 2",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 3,
+      "sort_key_hex": "0x7",
+      "prices": [
+        12000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 15,
+      "skill_id": 15,
+      "name": "Uppercut 3",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 7,
+      "sort_key_hex": "0x8",
+      "prices": [
+        4000,
+        7500,
+        12500
+      ]
+    },
+    {
+      "index": 16,
+      "skill_id": 16,
+      "name": "Chop",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 0,
+      "sort_key_hex": "0x19",
+      "prices": [
+        5000,
+        3000,
+        5000
+      ]
+    },
+    {
+      "index": 17,
+      "skill_id": 17,
+      "name": "Elbow Spin 1",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 0,
+      "sort_key_hex": "0x1A",
+      "prices": [
+        8000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 18,
+      "skill_id": 18,
+      "name": "Elbow Spin 2",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 3,
+      "sort_key_hex": "0x1B",
+      "prices": [
+        11000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 19,
+      "skill_id": 19,
+      "name": "Elbow Spin 3",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 6,
+      "sort_key_hex": "0x1C",
+      "prices": [
+        6000,
+        7500,
+        12500
+      ]
+    },
+    {
+      "index": 20,
+      "skill_id": 20,
+      "name": "Pay Up",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 0,
+      "sort_key_hex": "0x17",
+      "prices": [
+        10000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 21,
+      "skill_id": 21,
+      "name": "Really Pay Up",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 3,
+      "sort_key_hex": "0x18",
+      "prices": [
+        50000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 22,
+      "skill_id": 22,
+      "name": "Pay Up NOW!",
+      "prereq_id": -1,
+      "flags_hex": "0xA",
+      "slot_group": 9,
+      "sort_key_hex": "0x6A",
+      "prices": [
+        5000,
+        7500,
+        12500
+      ]
+    },
+    {
+      "index": 23,
+      "skill_id": 23,
+      "name": "Pimp Hand",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 0,
+      "sort_key_hex": "0x9",
+      "prices": [
+        9000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 24,
+      "skill_id": 24,
+      "name": "Pimp Smack",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 2,
+      "sort_key_hex": "0xA",
+      "prices": [
+        45000,
+        1000,
+        0
+      ]
+    },
+    {
+      "index": 25,
+      "skill_id": 25,
+      "name": "Godly Smack",
+      "prereq_id": -1,
+      "flags_hex": "0x22",
+      "slot_group": 9,
+      "sort_key_hex": "0x69",
+      "prices": [
+        3000,
+        4500,
+        7500
+      ]
+    },
+    {
+      "index": 26,
+      "skill_id": 26,
+      "name": "Low Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x4",
+      "slot_group": 0,
+      "sort_key_hex": "0x2F",
+      "prices": [
+        6000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 27,
+      "skill_id": 27,
+      "name": "Low Kick 2",
+      "prereq_id": -1,
+      "flags_hex": "0x0",
+      "slot_group": 3,
+      "sort_key_hex": "0x30",
+      "prices": [
+        35000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 28,
+      "skill_id": 28,
+      "name": "Godly Low Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x0",
+      "slot_group": 9,
+      "sort_key_hex": "0x6C",
+      "prices": [
+        6000,
+        12000,
+        20000
+      ]
+    },
+    {
+      "index": 29,
+      "skill_id": 29,
+      "name": "Right Roundhouse 1",
+      "prereq_id": -1,
+      "flags_hex": "0x1",
+      "slot_group": 0,
+      "sort_key_hex": "0x31",
+      "prices": [
+        10000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 30,
+      "skill_id": 30,
+      "name": "Right Roundhouse 2",
+      "prereq_id": -1,
+      "flags_hex": "0x0",
+      "slot_group": 3,
+      "sort_key_hex": "0x32",
+      "prices": [
+        15000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 31,
+      "skill_id": 31,
+      "name": "Right Roundhouse 3",
+      "prereq_id": -1,
+      "flags_hex": "0x0",
+      "slot_group": 6,
+      "sort_key_hex": "0x33",
+      "prices": [
+        8000,
+        18000,
+        30000
+      ]
+    },
+    {
+      "index": 32,
+      "skill_id": 32,
+      "name": "Left Roundhouse",
+      "prereq_id": -1,
+      "flags_hex": "0x0",
+      "slot_group": 0,
+      "sort_key_hex": "0x34",
+      "prices": [
+        8000,
+        6000,
+        10000
+      ]
+    },
+    {
+      "index": 33,
+      "skill_id": 33,
+      "name": "Spinning Backfist",
+      "prereq_id": -1,
+      "flags_hex": "0x26",
+      "slot_group": 0,
+      "sort_key_hex": "0x1D",
+      "prices": [
+        4000,
+        6000,
+        10000
+      ]
+    },
+    {
+      "index": 34,
+      "skill_id": 34,
+      "name": "Backfist Strike 1",
+      "prereq_id": -1,
+      "flags_hex": "0x6",
+      "slot_group": 0,
+      "sort_key_hex": "0x1E",
+      "prices": [
+        12000,
+        15000,
+        25000
+      ]
+    },
+    {
+      "index": 35,
+      "skill_id": 35,
+      "name": "Double Spin Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x28",
+      "slot_group": 6,
+      "sort_key_hex": "0x5B",
+      "prices": [
+        9000,
+        12000,
+        20000
+      ]
+    },
+    {
+      "index": 36,
+      "skill_id": 36,
+      "name": "Mule Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x44",
+      "slot_group": 1,
+      "sort_key_hex": "0x5A",
+      "prices": [
+        5000,
+        13500,
+        22500
+      ]
+    },
+    {
+      "index": 37,
+      "skill_id": 37,
+      "name": "High Side Kick 1",
+      "prereq_id": -1,
+      "flags_hex": "0x1",
+      "slot_group": 0,
+      "sort_key_hex": "0x35",
+      "prices": [
+        10000,
+        19500,
+        32500
+      ]
+    },
+    {
+      "index": 38,
+      "skill_id": 38,
+      "name": "Rolling Sobat",
+      "prereq_id": -1,
+      "flags_hex": "0x8",
+      "slot_group": 5,
+      "sort_key_hex": "0x43",
+      "prices": [
+        11000,
+        24000,
+        40000
+      ]
+    },
+    {
+      "index": 39,
+      "skill_id": 39,
+      "name": "Hayamaker 1",
+      "prereq_id": -1,
+      "flags_hex": "0x22",
+      "slot_group": 3,
+      "sort_key_hex": "0x28",
+      "prices": [
+        6000,
+        19500,
+        32500
+      ]
+    },
+    {
+      "index": 40,
+      "skill_id": 40,
+      "name": "High Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x0",
+      "slot_group": 1,
+      "sort_key_hex": "0x38",
+      "prices": [
+        5000,
+        6000,
+        10000
+      ]
+    },
+    {
+      "index": 41,
+      "skill_id": 41,
+      "name": "Knee Strike",
+      "prereq_id": -1,
+      "flags_hex": "0x4",
+      "slot_group": 0,
+      "sort_key_hex": "0x39",
+      "prices": [
+        8000,
+        12000,
+        20000
+      ]
+    },
+    {
+      "index": 42,
+      "skill_id": 42,
+      "name": "High Snap Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x4",
+      "slot_group": 3,
+      "sort_key_hex": "0x56",
+      "prices": [
+        10000,
+        12000,
+        20000
+      ]
+    },
+    {
+      "index": 43,
+      "skill_id": 43,
+      "name": "Triple Side Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x4",
+      "slot_group": 3,
+      "sort_key_hex": "0x57",
+      "prices": [
+        18000,
+        12000,
+        20000
+      ]
+    },
+    {
+      "index": 44,
+      "skill_id": 44,
+      "name": "Flying Triple",
+      "prereq_id": -1,
+      "flags_hex": "0x44",
+      "slot_group": 9,
+      "sort_key_hex": "0x58",
+      "prices": [
+        9000,
+        10500,
+        17500
+      ]
+    },
+    {
+      "index": 45,
+      "skill_id": 45,
+      "name": "Step Back Kick",
+      "prereq_id": -1,
+      "flags_hex": "0xC",
+      "slot_group": 3,
+      "sort_key_hex": "0x59",
+      "prices": [
+        14000,
+        12000,
+        25000
+      ]
+    },
+    {
+      "index": 46,
+      "skill_id": 46,
+      "name": "Fist of Justice",
+      "prereq_id": -1,
+      "flags_hex": "0x202",
+      "slot_group": 2,
+      "sort_key_hex": "0x140025",
+      "prices": [
+        9000,
+        12000,
+        20000
+      ]
+    },
+    {
+      "index": 47,
+      "skill_id": 47,
+      "name": "Reverse Sweep",
+      "prereq_id": -1,
+      "flags_hex": "0x1000",
+      "slot_group": 1,
+      "sort_key_hex": "0x3C",
+      "prices": [
+        13000,
+        19500,
+        32500
+      ]
+    },
+    {
+      "index": 48,
+      "skill_id": 48,
+      "name": "Back Roundhouse",
+      "prereq_id": -1,
+      "flags_hex": "0x0",
+      "slot_group": 4,
+      "sort_key_hex": "0x3D",
+      "prices": [
+        9000,
+        21000,
+        35000
+      ]
+    },
+    {
+      "index": 49,
+      "skill_id": 49,
+      "name": "Spinning Sobat",
+      "prereq_id": -1,
+      "flags_hex": "0x20",
+      "slot_group": 2,
+      "sort_key_hex": "0x42",
+      "prices": [
+        8500,
+        22500,
+        45000
+      ]
+    },
+    {
+      "index": 50,
+      "skill_id": 50,
+      "name": "Somersault",
+      "prereq_id": -1,
+      "flags_hex": "0x40",
+      "slot_group": 2,
+      "sort_key_hex": "0x55",
+      "prices": [
+        20000,
+        30000,
+        50000
+      ]
+    },
+    {
+      "index": 51,
+      "skill_id": 51,
+      "name": "One-Two Punch",
+      "prereq_id": -1,
+      "flags_hex": "0x4A",
+      "slot_group": 5,
+      "sort_key_hex": "0x2C",
+      "prices": [
+        7000,
+        37500,
+        62500
+      ]
+    },
+    {
+      "index": 52,
+      "skill_id": 52,
+      "name": "Barrel Roll Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x9",
+      "slot_group": 0,
+      "sort_key_hex": "0x5C",
+      "prices": [
+        8000,
+        18000,
+        30000
+      ]
+    },
+    {
+      "index": 53,
+      "skill_id": 53,
+      "name": "Expert Sobat",
+      "prereq_id": -1,
+      "flags_hex": "0x20",
+      "slot_group": 1,
+      "sort_key_hex": "0x3F",
+      "prices": [
+        12000,
+        27000,
+        54000
+      ]
+    },
+    {
+      "index": 54,
+      "skill_id": 54,
+      "name": "Dashing Sobat",
+      "prereq_id": -1,
+      "flags_hex": "0x8",
+      "slot_group": 5,
+      "sort_key_hex": "0x40",
+      "prices": [
+        11000,
+        16500,
+        27500
+      ]
+    },
+    {
+      "index": 55,
+      "skill_id": 55,
+      "name": "Hand Plant Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x44",
+      "slot_group": 3,
+      "sort_key_hex": "0x50",
+      "prices": [
+        10000,
+        21000,
+        35000
+      ]
+    },
+    {
+      "index": 56,
+      "skill_id": 56,
+      "name": "High Cross Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x0",
+      "slot_group": 2,
+      "sort_key_hex": "0x41",
+      "prices": [
+        13000,
+        18000,
+        36000
+      ]
+    },
+    {
+      "index": 57,
+      "skill_id": 57,
+      "name": "Flying Knee",
+      "prereq_id": -1,
+      "flags_hex": "0x40",
+      "slot_group": 5,
+      "sort_key_hex": "0x3B",
+      "prices": [
+        13000,
+        30000,
+        50000
+      ]
+    },
+    {
+      "index": 58,
+      "skill_id": 58,
+      "name": "Elbow Vortex",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 3,
+      "sort_key_hex": "0x2D",
+      "prices": [
+        10000,
+        19500,
+        39000
+      ]
+    },
+    {
+      "index": 59,
+      "skill_id": 59,
+      "name": "Forearm Smash 1",
+      "prereq_id": -1,
+      "flags_hex": "0xA",
+      "slot_group": 2,
+      "sort_key_hex": "0x2A",
+      "prices": [
+        32000,
+        33000,
+        66000
+      ]
+    },
+    {
+      "index": 60,
+      "skill_id": 60,
+      "name": "Palm Smash",
+      "prereq_id": -1,
+      "flags_hex": "0x40A",
+      "slot_group": 7,
+      "sort_key_hex": "0x2E",
+      "prices": [
+        12000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 61,
+      "skill_id": 61,
+      "name": "Reverse Hell Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x8",
+      "slot_group": 2,
+      "sort_key_hex": "0x3E",
+      "prices": [
+        9500,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 62,
+      "skill_id": 62,
+      "name": "Double Snap Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x40",
+      "slot_group": 3,
+      "sort_key_hex": "0x51",
+      "prices": [
+        10000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 63,
+      "skill_id": 63,
+      "name": "Sugar Gene Combo",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 3,
+      "sort_key_hex": "0x22",
+      "prices": [
+        14000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 64,
+      "skill_id": 64,
+      "name": "Floating Butterfly",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 5,
+      "sort_key_hex": "0x23",
+      "prices": [
+        18000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 65,
+      "skill_id": 65,
+      "name": "Stinging Bee",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 7,
+      "sort_key_hex": "0x24",
+      "prices": [
+        8000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 66,
+      "skill_id": 66,
+      "name": "Punch Rush",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 9,
+      "sort_key_hex": "0x21",
+      "prices": [
+        5000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 67,
+      "skill_id": 67,
+      "name": "Chin Music",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 1,
+      "sort_key_hex": "0x20",
+      "prices": [
+        400000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 68,
+      "skill_id": 68,
+      "name": "Invincible Fist",
+      "prereq_id": -1,
+      "flags_hex": "0x602",
+      "slot_group": 9,
+      "sort_key_hex": "0x71",
+      "prices": [
+        11000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 69,
+      "skill_id": 69,
+      "name": "Right High Knee",
+      "prereq_id": -1,
+      "flags_hex": "0x20",
+      "slot_group": 4,
+      "sort_key_hex": "0x3A",
+      "prices": [
+        6500,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 70,
+      "skill_id": 70,
+      "name": "Drunken Twist",
+      "prereq_id": -1,
+      "flags_hex": "0x1002",
+      "slot_group": 4,
+      "sort_key_hex": "0x48",
+      "prices": [
+        6500,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 71,
+      "skill_id": 71,
+      "name": "Drunken Fist 1",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 1,
+      "sort_key_hex": "0x44",
+      "prices": [
+        7500,
+        23000,
+        0
+      ]
+    },
+    {
+      "index": 72,
+      "skill_id": 72,
+      "name": "Drunken Sweep",
+      "prereq_id": -1,
+      "flags_hex": "0x1000",
+      "slot_group": 4,
+      "sort_key_hex": "0x4E",
+      "prices": [
+        10000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 73,
+      "skill_id": 73,
+      "name": "Toe Touch Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x8",
+      "slot_group": 4,
+      "sort_key_hex": "0x52",
+      "prices": [
+        7500,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 74,
+      "skill_id": 74,
+      "name": "Drunken Fall",
+      "prereq_id": -1,
+      "flags_hex": "0x1008",
+      "slot_group": 4,
+      "sort_key_hex": "0x4F",
+      "prices": [
+        10000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 75,
+      "skill_id": 75,
+      "name": "Heel Drop",
+      "prereq_id": -1,
+      "flags_hex": "0x40",
+      "slot_group": 4,
+      "sort_key_hex": "0x53",
+      "prices": [
+        10000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 76,
+      "skill_id": 76,
+      "name": "Side Swipe",
+      "prereq_id": -1,
+      "flags_hex": "0x22",
+      "slot_group": 4,
+      "sort_key_hex": "0x47",
+      "prices": [
+        8000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 77,
+      "skill_id": 77,
+      "name": "Chin Rocker",
+      "prereq_id": -1,
+      "flags_hex": "0x1002",
+      "slot_group": 9,
+      "sort_key_hex": "0x46",
+      "prices": [
+        20000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 78,
+      "skill_id": 78,
+      "name": "Rocket Uppercut",
+      "prereq_id": -1,
+      "flags_hex": "0x42",
+      "slot_group": 5,
+      "sort_key_hex": "0x4B",
+      "prices": [
+        10000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 79,
+      "skill_id": 79,
+      "name": "Overhead Blow",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 4,
+      "sort_key_hex": "0x49",
+      "prices": [
+        11000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 80,
+      "skill_id": 80,
+      "name": "Stomping Fist",
+      "prereq_id": -1,
+      "flags_hex": "0x42",
+      "slot_group": 5,
+      "sort_key_hex": "0x4A",
+      "prices": [
+        15000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 81,
+      "skill_id": 81,
+      "name": "Right Twister",
+      "prereq_id": -1,
+      "flags_hex": "0x1002",
+      "slot_group": 9,
+      "sort_key_hex": "0x4C",
+      "prices": [
+        12000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 82,
+      "skill_id": 82,
+      "name": "Left Twister",
+      "prereq_id": -1,
+      "flags_hex": "0x1002",
+      "slot_group": 5,
+      "sort_key_hex": "0x4D",
+      "prices": [
+        90000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 83,
+      "skill_id": 83,
+      "name": "Half Moon Kick",
+      "prereq_id": -1,
+      "flags_hex": "0x1040",
+      "slot_group": 6,
+      "sort_key_hex": "0x54",
+      "prices": [
+        6000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 84,
+      "skill_id": 84,
+      "name": "Guard Breaker 1",
+      "prereq_id": -1,
+      "flags_hex": "0x23",
+      "slot_group": 0,
+      "sort_key_hex": "0x5D",
+      "prices": [
+        5000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 85,
+      "skill_id": 85,
+      "name": "Charged Punch 1",
+      "prereq_id": -1,
+      "flags_hex": "0x243",
+      "slot_group": 0,
+      "sort_key_hex": "0x5F",
+      "prices": [
+        2000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 86,
+      "skill_id": 86,
+      "name": "Short Uppercut 1",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 0,
+      "sort_key_hex": "0x14",
+      "prices": [
+        5000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 87,
+      "skill_id": 87,
+      "name": "Short Uppercut 2",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 4,
+      "sort_key_hex": "0x15",
+      "prices": [
+        8000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 88,
+      "skill_id": 88,
+      "name": "Short Uppercut 3",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 6,
+      "sort_key_hex": "0x16",
+      "prices": [
+        2000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 89,
+      "skill_id": 89,
+      "name": "Right Hook 1",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 0,
+      "sort_key_hex": "0x11",
+      "prices": [
+        5000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 90,
+      "skill_id": 90,
+      "name": "Right Hook 2",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 2,
+      "sort_key_hex": "0x12",
+      "prices": [
+        8000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 91,
+      "skill_id": 91,
+      "name": "Right Hook 3",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 5,
+      "sort_key_hex": "0x13",
+      "prices": [
+        20000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 92,
+      "skill_id": 92,
+      "name": "Granny Smacker",
+      "prereq_id": -1,
+      "flags_hex": "0x12",
+      "slot_group": 5,
+      "sort_key_hex": "0x63",
+      "prices": [
+        13000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 93,
+      "skill_id": 93,
+      "name": "Yes Man Kablaam",
+      "prereq_id": -1,
+      "flags_hex": "0x802",
+      "slot_group": 2,
+      "sort_key_hex": "0x64",
+      "prices": [
+        35000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 94,
+      "skill_id": 94,
+      "name": "Jab of God",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 9,
+      "sort_key_hex": "0x65",
+      "prices": [
+        40000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 95,
+      "skill_id": 95,
+      "name": "Godly Straight",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 9,
+      "sort_key_hex": "0x66",
+      "prices": [
+        45000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 96,
+      "skill_id": 96,
+      "name": "God Hook",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 9,
+      "sort_key_hex": "0x67",
+      "prices": [
+        50000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 97,
+      "skill_id": 97,
+      "name": "God Uppercut",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 9,
+      "sort_key_hex": "0x68",
+      "prices": [
+        55000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 98,
+      "skill_id": 98,
+      "name": "Godly Chop",
+      "prereq_id": -1,
+      "flags_hex": "0x22",
+      "slot_group": 9,
+      "sort_key_hex": "0x6B",
+      "prices": [
+        600000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 99,
+      "skill_id": 99,
+      "name": "Fist of God",
+      "prereq_id": -1,
+      "flags_hex": "0x202",
+      "slot_group": 9,
+      "sort_key_hex": "0x70",
+      "prices": [
+        10000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 100,
+      "skill_id": 100,
+      "name": "High Side Kick 2",
+      "prereq_id": -1,
+      "flags_hex": "0x0",
+      "slot_group": 3,
+      "sort_key_hex": "0x36",
+      "prices": [
+        15000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 101,
+      "skill_id": 101,
+      "name": "High Side Kick 3",
+      "prereq_id": -1,
+      "flags_hex": "0x0",
+      "slot_group": 6,
+      "sort_key_hex": "0x37",
+      "prices": [
+        22000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 102,
+      "skill_id": 102,
+      "name": "Mach Speed Jab 2",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 7,
+      "sort_key_hex": "0x27",
+      "prices": [
+        22000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 103,
+      "skill_id": 103,
+      "name": "Forearm Smash 2",
+      "prereq_id": -1,
+      "flags_hex": "0xA",
+      "slot_group": 6,
+      "sort_key_hex": "0x2B",
+      "prices": [
+        14000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 104,
+      "skill_id": 104,
+      "name": "Hayamaker 2",
+      "prereq_id": -1,
+      "flags_hex": "0xA",
+      "slot_group": 6,
+      "sort_key_hex": "0x29",
+      "prices": [
+        50000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 105,
+      "skill_id": 105,
+      "name": "Hayamaker of God",
+      "prereq_id": -1,
+      "flags_hex": "0x40A",
+      "slot_group": 9,
+      "sort_key_hex": "0x6D",
+      "prices": [
+        8000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 106,
+      "skill_id": 106,
+      "name": "Guard Break 2",
+      "prereq_id": -1,
+      "flags_hex": "0x22",
+      "slot_group": 2,
+      "sort_key_hex": "0x5E",
+      "prices": [
+        35000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 107,
+      "skill_id": 107,
+      "name": "God Breaker",
+      "prereq_id": -1,
+      "flags_hex": "0x22",
+      "slot_group": 9,
+      "sort_key_hex": "0x6E",
+      "prices": [
+        7000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 108,
+      "skill_id": 108,
+      "name": "Backfist Strike 2",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 4,
+      "sort_key_hex": "0x1F",
+      "prices": [
+        10000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 109,
+      "skill_id": 109,
+      "name": "Drunken Fist 2",
+      "prereq_id": -1,
+      "flags_hex": "0x2",
+      "slot_group": 4,
+      "sort_key_hex": "0x45",
+      "prices": [
+        8000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 110,
+      "skill_id": 110,
+      "name": "Charged Punch 2",
+      "prereq_id": -1,
+      "flags_hex": "0x242",
+      "slot_group": 0,
+      "sort_key_hex": "0x60",
+      "prices": [
+        12000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 111,
+      "skill_id": 111,
+      "name": "Charged Punch 3",
+      "prereq_id": -1,
+      "flags_hex": "0x242",
+      "slot_group": 3,
+      "sort_key_hex": "0x61",
+      "prices": [
+        20000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 112,
+      "skill_id": 112,
+      "name": "Charged Punch 4",
+      "prereq_id": -1,
+      "flags_hex": "0x242",
+      "slot_group": 6,
+      "sort_key_hex": "0x62",
+      "prices": [
+        100000,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 113,
+      "skill_id": 113,
+      "name": "God Charged Punch",
+      "prereq_id": -1,
+      "flags_hex": "0x242",
+      "slot_group": 9,
+      "sort_key_hex": "0x6F",
+      "prices": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "fixed": [
+    {
+      "index": 114,
+      "skill_id": null,
+      "name": "FixedMove_0",
+      "note": "Built-in non-shop action (guard break/taunt/dash/etc.)"
+    },
+    {
+      "index": 115,
+      "skill_id": null,
+      "name": "FixedMove_1",
+      "note": "Built-in non-shop action (guard break/taunt/dash/etc.)"
+    },
+    {
+      "index": 116,
+      "skill_id": null,
+      "name": "FixedMove_2",
+      "note": "Built-in non-shop action (guard break/taunt/dash/etc.)"
+    },
+    {
+      "index": 117,
+      "skill_id": null,
+      "name": "FixedMove_3",
+      "note": "Built-in non-shop action (guard break/taunt/dash/etc.)"
+    },
+    {
+      "index": 118,
+      "skill_id": null,
+      "name": "FixedMove_4",
+      "note": "Built-in non-shop action (guard break/taunt/dash/etc.)"
+    },
+    {
+      "index": 119,
+      "skill_id": null,
+      "name": "FixedMove_5",
+      "note": "Built-in non-shop action (guard break/taunt/dash/etc.)"
+    }
+  ]
+}

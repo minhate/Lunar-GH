@@ -1,0 +1,11 @@
+{
+  "id": "lunar_vanguard",
+  "name": "Lunar Vanguard (API Showcase)",
+  "author": "Lunar-GH",
+  "version": "1.0.0",
+  "prefix": "lv",
+  "priority": 10,
+  "enabled": true,
+  "target_serials": ["SLUS-21503"],
+  "description": "Full GHMODS Lua API showcase: 3D enemy HP/Dizzy tracker, Demon Host radar, D-Pad Left Ally recruit, L3/R3 combat toggles & selectable Powerups."
+}
