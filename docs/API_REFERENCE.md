@@ -228,6 +228,7 @@ Button names: `"SELECT"`, `"L3"`, `"R3"`, `"START"`, `"UP"`, `"RIGHT"`, `"DOWN"`
 Draws directly into PCSX2's framebuffer (`640x448` virtual canvas). Colors accept `"#RRGGBB"`, `"#RRGGBBAA"`, or packed `0xAABBGGRR` integers. See [`docs/API_UI.md`](API_UI.md) for layout tips.
 
 - **2D Primitives**: `text(x, y, text, color?, size?, align?, opts?)`, `rect(x, y, w, h, fill, stroke?)`, `rect_outline(x, y, w, h, color, thickness?)`, `bar(x, y, w, h, ratio, fg, bg?, label?)`, `badge(x, y, tag, bg, fg?, opts?)`, `circle(x, y, r, color, filled?)`, `line(x1, y1, x2, y2, color, width?)`, `toast(msg, secs?, opts?)`, `screen_size() -> 640, 448`.
+  - **`toast` `opts` (all optional)**: `x`, `y` (640x448 coords; auto-stacks from `y = 24`), `w`, `h` (override auto-fit box), `pad_x`, `pad_y`, `text_dx`, `text_dy`, `size`, `sx`, `sy`, `color` / `fg` (full native PS2 text color `#RRGGBBAA`), `bg`, `border`, `align` (`"center"` | `"left"`), `no_box` (`bool`).
 - **3D World Primitives**: `world_text(wx, wy, wz, offset_y, text, color?, size?)`, `world_bar(wx, wy, wz, offset_y, w, h, ratio, fg, bg?, label?)`, `world_badge(wx, wy, wz, offset_y, tag, bg, fg?, opts?)`, `enemy_bar(ptr, ratio, color, offset_y?, scale_y?)`.
 
 ---

@@ -455,6 +455,15 @@ function GHMODS.UI.world_bar(wx, wy, wz, offset_y, w, h, ratio, fg, bg, label) e
 ---@param opts? { w?: number, h?: number, text_dx?: number, text_dy?: number, size?: number, border?: string|integer }
 function GHMODS.UI.world_badge(wx, wy, wz, offset_y, tag, bg, fg, opts) end
 ---@param opts? { x?: number, y?: number, color?: string|integer, bg?: string|integer, border?: string|integer, size?: number, sx?: number, sy?: number, align?: '"left"'|'"center"'|integer, no_box?: boolean }
+--- Shows a temporary auto-sized notification banner (or text-only toast when `no_box = true`).
+--- `opts` fields (all optional):
+---   `x`, `y` (640x448 screen coords), `w`, `h` (override auto-fit box size),
+---   `pad_x`, `pad_y` (box padding), `text_dx`, `text_dy` (fine text offset),
+---   `size`, `sx`, `sy` (font scale), `color`/`fg` (text `#RRGGBBAA`),
+---   `bg` (box fill), `border` (box outline), `align` (`"center"` | `"left"`), `no_box` (bool).
+---@param msg string
+---@param secs? number
+---@param opts? table
 function GHMODS.UI.toast(msg, secs, opts) end
 ---Draw a native 3D cIDBase_trans gauge attached to an enemy's 3D HP bar (offset_y > 0 = below, < 0 = above).
 function GHMODS.UI.enemy_bar(ptr, ratio, color, offset_y, scale_y) end

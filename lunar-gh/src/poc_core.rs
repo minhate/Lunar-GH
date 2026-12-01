@@ -295,6 +295,7 @@ pub fn build_ghmods_core_bin() -> Vec<u8> {
     emit_patch_jal_single(&mut a, 0x0028_F578, "hook_em_bar_s3");
     emit_patch_jal_single(&mut a, 0x0028_FAD4, "hook_em_bar_s2");
     emit_patch_jal_single(&mut a, 0x0030_F1EC, "hook_gs_ui");
+    emit_patch_jal_single(&mut a, 0x002A_F844, "hook_font_color");
     emit_patch_jump(&mut a, 0x0020_8BE0, "hook_ally_tick");
     emit_patch_jump(&mut a, 0x0020_8CE4, "hook_ally_ai_timer");
     emit_patch_jump(&mut a, 0x0012_9718, "hook_ally_grab");
@@ -914,6 +915,18 @@ pub fn build_ghmods_core_bin() -> Vec<u8> {
     a.j_rel("gs_chk_text");
     a.emit(NOP);
 
+    // hook_font_color @ 0x002AF844 (replaces jal 0x002A4E58; delay slot sets a1 = 0x80808080):
+    // When [GHMODS_UI_BUF + 0x0C] != 0, override font RGBA color (t0 is live, use t1/t2 only).
+    a.label("hook_font_color");
+    a.li(reg::T1, addr::GHMODS_UI_BUF);
+    a.emit(lw(reg::T2, 0x0C, reg::T1));
+    a.beq(reg::T2, reg::ZERO, "font_col_pass");
+    a.emit(NOP);
+    a.emit(daddu(reg::A1, reg::T2, reg::ZERO));
+    a.label("font_col_pass");
+    a.emit(j(0x002A_4E58));
+    a.emit(NOP);
+
     a.label("gs_do_bar");
     a.emit(lw(reg::A0, 0x18, reg::S0)); // bg_abgr track
     a.beq(reg::A0, reg::ZERO, "gs_bar_fill");
@@ -997,10 +1010,15 @@ pub fn build_ghmods_core_bin() -> Vec<u8> {
     a.emit(lwc1(freg::F13, 0x30, reg::S0));
     a.emit(jal(0x002A_F698)); // setScale
     a.emit(daddu(reg::A0, reg::S4, reg::ZERO));
+    a.li(reg::T1, addr::GHMODS_UI_BUF);
+    a.emit(lw(reg::T0, 0x34, reg::S0)); // text_col (GS 0xAABBGGRR, 0 = vanilla white)
+    a.emit(sw(reg::T0, 0x0C, reg::T1));
     a.emit(daddu(reg::A1, reg::ZERO, reg::ZERO));
     a.emit(daddu(reg::A2, reg::ZERO, reg::ZERO));
     a.emit(jal(0x002A_F728)); // cMessDrawFont_draw(drawer, 0, 0)
     a.emit(daddu(reg::A0, reg::S4, reg::ZERO));
+    a.li(reg::T1, addr::GHMODS_UI_BUF);
+    a.emit(sw(reg::ZERO, 0x0C, reg::T1));
 
     a.label("gs_ui_next");
     a.emit(addiu(reg::S1, reg::S1, 1));

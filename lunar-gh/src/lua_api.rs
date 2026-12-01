@@ -316,6 +316,12 @@ struct ToastItem {
     rem: f64,
     x: Option<f32>,
     y: Option<f32>,
+    w: Option<f32>,
+    h: Option<f32>,
+    pad_x: f32,
+    pad_y: f32,
+    text_dx: f32,
+    text_dy: Option<f32>,
     col: u32,
     bg: u32,
     border: u32,
@@ -332,6 +338,12 @@ impl ToastItem {
             rem,
             x: None,
             y: None,
+            w: None,
+            h: None,
+            pad_x: 14.0,
+            pad_y: 4.0,
+            text_dx: 0.0,
+            text_dy: None,
             col: 0xF5F7_FCFF,
             bg: 0x080C_17DC,
             border: 0xE8C4_68DD,
@@ -347,6 +359,12 @@ impl ToastItem {
             rem: 5.0,
             x: Some(16.0),
             y: None,
+            w: None,
+            h: None,
+            pad_x: 10.0,
+            pad_y: 3.0,
+            text_dx: 0.0,
+            text_dy: None,
             col: 0xFF40_58FF,
             bg: 0,
             border: 0,
@@ -1472,8 +1490,12 @@ impl LuaRuntime {
 
         if write_gs_ui {
             let mut all_cmds: Vec<GsUiCmd> = st.draws.iter().take(58).cloned().collect();
-            for (i, t) in st.toasts.iter().take(6).enumerate() {
-                let y = t.y.unwrap_or_else(|| if t.no_box { 16.0 + (i as f32) * 14.0 } else { 18.0 + (i as f32) * 22.0 });
+            let mut stack_y = 24.0f32;
+            for t in st.toasts.iter().take(6) {
+                let chars = t.msg.chars().count().min(30) as f32;
+                let w = t.w.unwrap_or_else(|| (chars * 27.0 * t.sx + t.pad_x * 2.0).clamp(90.0, 592.0));
+                let h = t.h.unwrap_or_else(|| (34.0 * t.sy + t.pad_y * 2.0).max(16.0));
+                let y = t.y.unwrap_or(stack_y);
                 let tx = t.x.unwrap_or(320.0);
                 if t.no_box {
                     all_cmds.push(GsUiCmd {
@@ -1487,16 +1509,16 @@ impl LuaRuntime {
                         bg_abgr: 0,
                         ratio: 0.0,
                         text: t.msg.clone(),
-                        text_x: tx,
-                        text_y: y,
+                        text_x: tx + t.text_dx,
+                        text_y: y + t.text_dy.unwrap_or(0.0),
                         text_col: rgba_to_gs_abgr(t.col),
                         text_sx: t.sx,
                         text_sy: t.sy,
                     });
+                    if t.y.is_none() { stack_y += (30.0 * t.sy).max(14.0); }
                 } else {
-                    let w = 300.0;
-                    let h = 18.0;
-                    let rx = if t.align == 1 { tx - w * 0.5 } else { tx - 8.0 };
+                    let rx = if t.align == 1 { tx - w * 0.5 } else { tx - t.pad_x };
+                    let text_y = y + t.text_dy.unwrap_or_else(|| (h - 32.0 * t.sy) * 0.5 - 2.0);
                     all_cmds.push(GsUiCmd {
                         kind: 1,
                         align: t.align,
@@ -1508,12 +1530,13 @@ impl LuaRuntime {
                         bg_abgr: rgba_to_gs_abgr(t.border),
                         ratio: 0.0,
                         text: t.msg.clone(),
-                        text_x: tx,
-                        text_y: y - 1.5,
+                        text_x: tx + t.text_dx,
+                        text_y,
                         text_col: rgba_to_gs_abgr(t.col),
                         text_sx: t.sx,
                         text_sy: t.sy,
                     });
+                    if t.y.is_none() { stack_y += h + 6.0; }
                 }
             }
             let n = all_cmds.len().min(64);
@@ -1541,7 +1564,8 @@ impl LuaRuntime {
                 hdr_slots.extend_from_slice(&c.text_y.to_le_bytes());
                 hdr_slots.extend_from_slice(&c.text_sx.to_le_bytes());
                 hdr_slots.extend_from_slice(&c.text_sy.to_le_bytes());
-                hdr_slots.extend_from_slice(&[0u8; 12]);
+                hdr_slots.extend_from_slice(&c.text_col.to_le_bytes());
+                hdr_slots.extend_from_slice(&[0u8; 8]);
                 if has_txt {
                     str_buf.extend_from_slice(&encode_gh_text(&c.text, c.text_col));
                 } else {
@@ -2419,6 +2443,12 @@ impl LuaRuntime {
                 if let Some(o) = opts {
                     if let Ok(v) = o.get::<f32>("x") { item.x = Some(v); }
                     if let Ok(v) = o.get::<f32>("y") { item.y = Some(v); }
+                    if let Ok(v) = o.get::<f32>("w") { item.w = Some(v.max(20.0)); }
+                    if let Ok(v) = o.get::<f32>("h") { item.h = Some(v.max(12.0)); }
+                    if let Ok(v) = o.get::<f32>("pad_x") { item.pad_x = v.clamp(0.0, 120.0); }
+                    if let Ok(v) = o.get::<f32>("pad_y") { item.pad_y = v.clamp(0.0, 60.0); }
+                    if let Ok(v) = o.get::<f32>("text_dx") { item.text_dx = v; }
+                    if let Ok(v) = o.get::<f32>("text_dy") { item.text_dy = Some(v); }
                     if let Ok(v) = o.get::<bool>("no_box") { item.no_box = v; }
                     if let Ok(v) = o.get::<f32>("size") {
                         let sc = font_scale(Some(v));
@@ -2428,6 +2458,9 @@ impl LuaRuntime {
                     if let Ok(v) = o.get::<f32>("sx") { item.sx = v.clamp(0.15, 2.5); }
                     if let Ok(v) = o.get::<f32>("sy") { item.sy = v.clamp(0.15, 2.5); }
                     if let Ok(v) = o.get::<Value>("color") {
+                        if !matches!(v, Value::Nil) { item.col = parse_color_arg(v); }
+                    }
+                    if let Ok(v) = o.get::<Value>("fg") {
                         if !matches!(v, Value::Nil) { item.col = parse_color_arg(v); }
                     }
                     if let Ok(v) = o.get::<Value>("bg") {
